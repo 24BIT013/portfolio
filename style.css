@@ -1,0 +1,91 @@
+.header {
+  background: rgb(15, 147, 46);
+  color: rgb(245, 242, 242);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  border: 10px;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  color: #222;
+  line-height: 1.6;
+}
+.nav-links {
+  display: flex;
+  gap: 1rem;
+}
+
+a {
+  color: white;
+  font-style: italic;
+
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+  border-radius: 0.1rem;
+}
+
+.about img {
+  width: 9rem;
+  border-radius: 50%;
+}
+
+.about {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: center;
+  text-align: center;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+.project-card {
+  background: var(--white);
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.2rem 0.5rem rgba(0,0,0,0.1);
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 3px;
+  border-radius: 0.3rem;
+  margin-right: 20px;
+}
+.contact-form input,
+.contact-form textarea {
+  padding: 0.8rem;
+  width: 30%;
+  border: 1px solid #ccc;
+  border-radius: 0.3rem;
+  
+}
+ .contact-form button {
+    padding: 0.8rem 1.5rem;
+    background: rgb(15, 147, 46);
+    color: white;
+    width: 5%;
+    display: flex;
+    justify-content: center;
+    border-radius: 0.8rem;
+ }
